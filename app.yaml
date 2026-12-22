@@ -1,0 +1,18 @@
+id: pinetutor
+name: PineTutor
+name[zh]: 松果伴学
+version: 1.0.0
+author: PineTutor
+desc: Paper math practice and tutoring with MiniCPM
+desc[zh]: 拍照讲题、纸笔批改、专项练习与错题巩固
+icon: icon.png
+files:
+  - main.py
+  - icon.png
+  - app.yaml
+  - board.py
+  - cloud.py
+  - learning.py
+  - mathcore.py
+  - screen.py
+  - tutor.py
